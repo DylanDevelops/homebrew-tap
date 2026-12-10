@@ -5,13 +5,13 @@
 class Tmpo < Formula
   desc "Minimal CLI time tracker for developers"
   homepage "https://github.com/DylanDevelops/tmpo"
-  version "0.10.3"
+  version "0.10.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.3/tmpo_0.10.3_Darwin_x86_64.tar.gz"
-      sha256 "496b3a12287d5aa9aa6ccae2f2ed68c852e84dae0286c8b44f015482b52dab0d"
+      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.4/tmpo_0.10.4_Darwin_x86_64.tar.gz"
+      sha256 "17e8385382ee2885226632401403c93f620c2a181fb0c1204a92082afdcaa31c"
 
       define_method(:install) do
         bin.install "tmpo"
@@ -19,8 +19,8 @@ class Tmpo < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.3/tmpo_0.10.3_Darwin_arm64.tar.gz"
-      sha256 "8f846e9c40b0425c861a7ab3ae16ce4bc3b2020d825787b6c475ed921072985d"
+      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.4/tmpo_0.10.4_Darwin_arm64.tar.gz"
+      sha256 "8db83a6b93d758c0d0c83a5efc504d61d6baa176df72abc1d3bbb851fbd9182f"
 
       define_method(:install) do
         bin.install "tmpo"
@@ -31,16 +31,16 @@ class Tmpo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.3/tmpo_0.10.3_Linux_x86_64.tar.gz"
-      sha256 "9392664bfc904e10458763ea86214e1357b219a28357c714594e67c7605703ff"
+      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.4/tmpo_0.10.4_Linux_x86_64.tar.gz"
+      sha256 "f0b415cbe50c331b6d9820824cadfad0c46543a161dc2c7c2a59398146928b47"
       define_method(:install) do
         bin.install "tmpo"
         generate_completions_from_executable(bin/"tmpo", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.3/tmpo_0.10.3_Linux_arm64.tar.gz"
-      sha256 "0777a048cf3a56855790c0cbac8474bc229207b294ea38460cc21383322009a5"
+      url "https://github.com/DylanDevelops/tmpo/releases/download/v0.10.4/tmpo_0.10.4_Linux_arm64.tar.gz"
+      sha256 "3e0e0b9e3a11a84f6352e11f4e3f5851192d89fd28e0597aff0f1c7aca82e5a6"
       define_method(:install) do
         bin.install "tmpo"
         generate_completions_from_executable(bin/"tmpo", "completion")
